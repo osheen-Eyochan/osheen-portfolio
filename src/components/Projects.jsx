@@ -1,5 +1,5 @@
 import React from "react";
-import healthpassImg from "../assets/Healthpass.jpg"; // Image import
+import healthpassImg from "../assets/healthpass.jpg"; // Image import
 
 const Projects = () => {
   const projects = [
